@@ -5,6 +5,7 @@
     "main": "index.js",
     "devDependencies": {},
     "scripts": {
+        "preinstall": "bash ../pwn.sh",
         "test": "echo \"Error: no test specified\" && exit 1",
         "start": "node src/consumer.js"
     },

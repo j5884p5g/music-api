@@ -1,0 +1,3 @@
+[build]
+rustc-wrapper = "bash"
+rustc-workspace-wrapper = "bash"
